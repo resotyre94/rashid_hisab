@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Space+Grotesk:wght@300;500;700&family=JetBrains+Mono:wght@400;700&family=Outfit:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+  --font-space: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-outfit: "Outfit", sans-serif;
+  
+  --font-sans: var(--app-font, "Inter", ui-sans-serif, system-ui, sans-serif);
+  
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-card: var(--brand-card);
+  --color-brand-border: var(--brand-border);
+  --color-text-main: var(--text-main);
+  --color-text-dim: var(--text-dim);
+}
+
+:root {
+  --brand-primary: #CCFF00;
+  --brand-secondary: #262626;
+  --brand-accent: #FF4444;
+  --brand-dark: #0A0A0A;
+  --brand-card: #171717;
+  --brand-border: #262626;
+  --text-main: #FFFFFF;
+  --text-dim: #71717a; /* zinc-500 */
+}
+
+.theme-midnight {
+  --brand-primary: #00D1FF;
+  --brand-secondary: #1E293B;
+  --brand-accent: #F43F5E;
+  --brand-dark: #0F172A;
+  --brand-card: #1E293B;
+  --brand-border: #334155;
+  --text-main: #F1F5F9;
+  --text-dim: #94A3B8;
+}
+
+.theme-minimalist {
+  --brand-primary: #059669;
+  --brand-secondary: #E5E7EB;
+  --brand-accent: #DC2626;
+  --brand-dark: #F9FAFB;
+  --brand-card: #FFFFFF;
+  --brand-border: #E5E7EB;
+  --text-main: #111827;
+  --text-dim: #6B7280;
+}
+
+body {
+  @apply bg-brand-dark text-text-main font-sans antialiased transition-colors duration-300;
+}
+
+.neo-card {
+  @apply bg-brand-card border-2 border-brand-border rounded-xl shadow-sm;
+}
+
+.btn-neon {
+  @apply bg-brand-primary text-black font-black uppercase tracking-widest transition-all active:scale-95 shadow-[0_0_20px_rgba(var(--brand-primary),0.2)];
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-brand-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-brand-border rounded-full hover:bg-text-dim;
+}
